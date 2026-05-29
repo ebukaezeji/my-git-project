@@ -1,1 +1,2 @@
 Hello, Git! This is my first tracked file.
+I'm learning version control with Git and GitHub.
